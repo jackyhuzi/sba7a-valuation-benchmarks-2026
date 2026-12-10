@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 US Small Business Valuation Multiples &amp; SBA 7(a) SOP 50 10 8 Open Dataset | Technical Specification</title>
+  <meta name="description" content="Open CC BY 4.0 technical specification and 32-industry valuation benchmark dataset for US small-business and healthcare practice acquisitions under SBA SOP 50 10 8.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "2026 US Small Business & Practice Valuation Multiples and SBA 7(a) SOP 50 10 8 Benchmarks",
+    "description": "Structured benchmark dataset covering 32 US main-street, trade, and healthcare practice acquisition verticals: SDE/EBITDA multiple ranges, reference deal sizes, operator replacement salaries, maintenance CapEx, and Working Capital Peg risks.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isBasedOn": "https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026/",
+    "mainEntityOfPage": "https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026/",
+    "creator": {
+      "@type": "Organization",
+      "name": "SBA7aCalc.com",
+      "url": "https://sba7acalc.com/"
+    },
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026.json"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #F6F4EF; --surface: #FFFFFF; --navy: #0B2545; --forest: #1B6B3A; --ink: #1C2430; --muted: #526071; --line: #DDD8CE; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    header { background: var(--navy); color: #fff; padding: 28px 20px; border-bottom: 3px solid var(--forest); }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header h1 { margin: 0 0 8px; font-size: 1.75rem; line-height: 1.25; }
+    header p { margin: 0; color: #D7E1EC; font-size: 0.98rem; }
+    main { padding: 32px 0 56px; }
+    section { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 24px 28px; margin-bottom: 24px; }
+    h2 { margin-top: 0; color: var(--navy); font-size: 1.25rem; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+    a { color: var(--navy); font-weight: 600; text-decoration-color: var(--forest); }
+    a:hover { color: var(--forest); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; margin-top: 12px; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+    th { background: #F1EFEA; color: var(--navy); font-weight: 700; }
+    .num { text-align: right; white-space: nowrap; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .pill { display: inline-block; padding: 7px 14px; background: var(--navy); color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.9rem; }
+    .pill.sec { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+    code { background: #F1EFEA; padding: 2px 5px; border-radius: 3px; font-size: 0.88em; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 16px 20px 36px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>2026 US Small Business Valuation Multiples &amp; SBA 7(a) SOP 50 10 8 Dataset</h1>
+      <p>Open CC BY 4.0 research specification, formula reference, and direct machine-readable endpoints maintained by <a href="https://sba7acalc.com/" style="color:#fff;text-decoration:underline;">SBA7aCalc.com</a>.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>1. Canonical Dataset &amp; Interactive Underwriting Workstation</h2>
+      <p>This technical note documents the open 32-industry acquisition valuation dataset published at <a href="https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026/">SBA7aCalc.com 2026 Valuation Benchmarks</a>. Every figure is structured for pre-LOI due diligence under SBA SOP 50 10 8 rules with zero email gate and zero broker lead selling.</p>
+      <div class="pill-row">
+        <a class="pill" href="https://sba7acalc.com/calculators/sba-7a-loan-calculator/">Open SBA 7(a) SOP 50 10 8 Calculator</a>
+        <a class="pill sec" href="https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026.csv">Download CSV (32 Verticals)</a>
+        <a class="pill sec" href="https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026.json">Download JSON Endpoint</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Selected Industry Multiples &amp; Bankable CFADS Haircuts (12 of 32 Verticals)</h2>
+      <p>Broker headline SDE rarely matches bankable Cash Flow Available for Debt Service (CFADS). Preferred Lenders (PLPs) deduct replacement operator pay and recurring maintenance CapEx before testing the 1.15x–1.25x DSCR floor.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Industry Vertical</th>
+            <th>Typical Multiple Range</th>
+            <th class="num">Ref. Deal</th>
+            <th class="num">Broker SDE</th>
+            <th class="num">GM Pay</th>
+            <th class="num">Maint. CapEx</th>
+            <th>Vertical Model</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Dental Practice</td><td>65%–85% Collections (4.0x–6.0x EBITDA)</td><td class="num">$950,000</td><td class="num">$310,000</td><td class="num">$140,000</td><td class="num">$22,000</td><td><a href="https://sba7acalc.com/industries/dental-practice-valuation-calculator/">Dental Calculator</a></td></tr>
+          <tr><td>Veterinary Practice</td><td>4.5x–7.0x Adjusted EBITDA</td><td class="num">$1,450,000</td><td class="num">$390,000</td><td class="num">$145,000</td><td class="num">$25,000</td><td><a href="https://sba7acalc.com/industries/veterinary-practice-valuation-calculator/">Veterinary Calculator</a></td></tr>
+          <tr><td>HVAC Business</td><td>3.0x–4.8x SDE</td><td class="num">$1,400,000</td><td class="num">$410,000</td><td class="num">$105,000</td><td class="num">$38,000</td><td><a href="https://sba7acalc.com/industries/hvac-business-valuation-calculator/">HVAC Calculator</a></td></tr>
+          <tr><td>Plumbing Business</td><td>2.8x–4.5x SDE</td><td class="num">$1,150,000</td><td class="num">$350,000</td><td class="num">$95,000</td><td class="num">$32,000</td><td><a href="https://sba7acalc.com/industries/plumbing-business-valuation-calculator/">Plumbing Calculator</a></td></tr>
+          <tr><td>Accounting &amp; CPA Firm</td><td>0.9x–1.3x Gross Billings</td><td class="num">$880,000</td><td class="num">$295,000</td><td class="num">$110,000</td><td class="num">$8,000</td><td><a href="https://sba7acalc.com/industries/accounting-cpa-firm-valuation-calculator/">CPA Firm Calculator</a></td></tr>
+          <tr><td>Pest Control Business</td><td>1.0x–1.5x Recurring Rev</td><td class="num">$1,200,000</td><td class="num">$315,000</td><td class="num">$85,000</td><td class="num">$22,000</td><td><a href="https://sba7acalc.com/industries/pest-control-business-valuation-calculator/">Pest Control Model</a></td></tr>
+          <tr><td>Auto Repair Shop</td><td>2.6x–4.0x SDE</td><td class="num">$890,000</td><td class="num">$285,000</td><td class="num">$85,000</td><td class="num">$22,000</td><td><a href="https://sba7acalc.com/industries/auto-repair-shop-valuation-calculator/">Auto Repair Model</a></td></tr>
+          <tr><td>Car Wash Business</td><td>4.0x–6.5x EBITDA (+ Real Estate)</td><td class="num">$2,400,000</td><td class="num">$540,000</td><td class="num">$85,000</td><td class="num">$55,000</td><td><a href="https://sba7acalc.com/industries/car-wash-valuation-calculator/">Car Wash Model</a></td></tr>
+          <tr><td>Self-Storage Facility</td><td>6.5%–8.5% Cap Rate on NOI</td><td class="num">$2,800,000</td><td class="num">$340,000</td><td class="num">$45,000</td><td class="num">$25,000</td><td><a href="https://sba7acalc.com/industries/self-storage-sba-valuation-calculator/">Self-Storage Model</a></td></tr>
+          <tr><td>Insurance Agency</td><td>2.0x–3.0x Annual Commissions</td><td class="num">$1,300,000</td><td class="num">$350,000</td><td class="num">$100,000</td><td class="num">$6,000</td><td><a href="https://sba7acalc.com/industries/insurance-agency-valuation-calculator/">Insurance Model</a></td></tr>
+          <tr><td>MedSpa &amp; Aesthetic Salon</td><td>3.0x–5.0x Adjusted EBITDA</td><td class="num">$1,150,000</td><td class="num">$335,000</td><td class="num">$95,000</td><td class="num">$32,000</td><td><a href="https://sba7acalc.com/industries/hair-salon-medspa-valuation-calculator/">MedSpa Model</a></td></tr>
+          <tr><td>B2B SaaS &amp; Agency</td><td>3.2x–5.5x SDE</td><td class="num">$1,350,000</td><td class="num">$360,000</td><td class="num">$100,000</td><td class="num">$8,000</td><td><a href="https://sba7acalc.com/industries/b2b-saas-agency-valuation-calculator/">B2B SaaS Model</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. SBA SOP 50 10 8 Rules, 7(a) vs. 504 &amp; State Closing Costs</h2>
+      <ul>
+        <li><strong>Equity Injection Floor:</strong> Complete change-of-ownership acquisitions require at least <code>10%</code> of Total Project Cost, with at least <code>5%</code> unborrowed buyer hard cash and at most <code>5%</code> from a seller note on full standby for the full SBA loan term. Read the full <a href="https://sba7acalc.com/guides/sba-sop-50-10-8-acquisition-rules-guide/">SBA SOP 50 10 8 Acquisition Rules Guide</a>.</li>
+        <li><strong>Working Capital Pegs:</strong> Seasonal trades and prepaid-deposit businesses require a formal closing true-up; model Day-1 liquidity via the <a href="https://sba7acalc.com/calculators/working-capital-peg-calculator/">Working Capital Peg Calculator</a>.</li>
+        <li><strong>Owner-Occupied Real Estate:</strong> Compare 10-year goodwill amortization against 25-year blended real-estate terms in the <a href="https://sba7acalc.com/calculators/sba-7a-vs-504-calculator/">SBA 7(a) vs. SBA 504 Calculator</a> and review <a href="https://sba7acalc.com/guides/asset-purchase-vs-stock-purchase-sba-7a/">Asset Purchase vs. Stock Purchase under SBA 7(a)</a>.</li>
+        <li><strong>State-Level Closing Nuances:</strong> Documentary stamp taxes and UCC recording rules vary sharply by state—compare <a href="https://sba7acalc.com/states/florida-sba-7a-loan-calculator/">Florida SBA 7(a) Calculator</a> (FL doc stamp tax on promissory notes) and <a href="https://sba7acalc.com/states/texas-sba-7a-loan-calculator/">Texas SBA 7(a) Calculator</a> (zero state income tax, strong main-street deal volume), or browse all <a href="https://sba7acalc.com/states/">50 US State SBA 7(a) Calculators</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Published under CC BY 4.0 from <a href="https://github.com/jackyhuzi/sba7a-valuation-benchmarks-2026">github.com/jackyhuzi/sba7a-valuation-benchmarks-2026</a> · Canonical source: <a href="https://sba7acalc.com/">SBA7aCalc.com</a>. Educational modeling benchmarks only; not legal, CPA, or lending advice.
+  </footer>
+</body>
+</html>
