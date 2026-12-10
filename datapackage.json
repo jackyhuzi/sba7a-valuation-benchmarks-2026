@@ -1,0 +1,41 @@
+{
+  "name": "us-small-business-valuation-multiples-2026",
+  "title": "2026 US Small Business & Practice Valuation Multiples and SBA 7(a) SOP 50 10 8 Benchmarks",
+  "description": "Open structured dataset covering 32 US main-street, trade, and healthcare practice acquisition verticals under SBA SOP 50 10 8.",
+  "version": "1.0.0",
+  "homepage": "https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "sba-7a",
+    "sop-50-10-8",
+    "business-valuation",
+    "sde-multiples",
+    "ebitda-multiples",
+    "dscr",
+    "working-capital-peg"
+  ],
+  "contributors": [
+    {
+      "title": "SBA7aCalc.com",
+      "path": "https://sba7acalc.com/",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "valuation-multiples-2026-csv",
+      "path": "https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "valuation-multiples-2026-json",
+      "path": "https://sba7acalc.com/benchmarks/us-small-business-valuation-multiples-2026.json",
+      "format": "json"
+    }
+  ]
+}
